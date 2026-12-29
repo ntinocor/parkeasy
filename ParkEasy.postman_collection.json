@@ -1,0 +1,13 @@
+{
+  "info": {
+    "name": "ParkEasy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "T-001 · 90 min · 5.00", "request": { "method": "GET", "url": "http://localhost:8080/api/tickets/T-001" } },
+    { "name": "T-002 · 600 min · tope 15.00", "request": { "method": "GET", "url": "http://localhost:8080/api/tickets/T-002" } },
+    { "name": "T-003 · abonado · 2.00", "request": { "method": "GET", "url": "http://localhost:8080/api/tickets/T-003" } },
+    { "name": "T-999 · inexistente · 404", "request": { "method": "GET", "url": "http://localhost:8080/api/tickets/T-999" } },
+    { "name": "Health", "request": { "method": "GET", "url": "http://localhost:8080/actuator/health" } }
+  ]
+}

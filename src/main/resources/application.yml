@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: park-easy
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+parking:
+  precio-hora: 2.50
+  descuento-abonado: 0.20
+  maximo-diario: 15.00
